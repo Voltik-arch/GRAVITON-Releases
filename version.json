@@ -1,0 +1,7 @@
+{
+  "product": "GRAVITON",
+  "version": "6.9.6",
+  "windowsAsset": "GRAVITON-6.9.6-Windows.zip",
+  "androidAsset": "GRAVITON-6.9.6.apk",
+  "releaseChannel": "stable"
+}
