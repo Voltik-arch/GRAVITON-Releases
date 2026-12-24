@@ -1,10 +1,13 @@
 {
   "product": "GRAVITON",
-  "version": "6.9.6",
+  "version": "6.9.7",
   "releaseChannel": "stable",
-  "releaseUrl": "https://github.com/Voltik-arch/GRAVITON-Releases/releases/tag/v6.9.6",
-  "windowsAsset": "GRAVITON-6.9.6-Windows.zip",
-  "androidAsset": "GRAVITON-6.9.6.apk",
-  "windowsUrl": "https://github.com/Voltik-arch/GRAVITON-Releases/releases/latest/download/GRAVITON-6.9.6-Windows.zip",
-  "androidUrl": "https://github.com/Voltik-arch/GRAVITON-Releases/releases/latest/download/GRAVITON-6.9.6.apk"
+  "releaseUrl": "https://github.com/Voltik-arch/GRAVITON-Releases/releases/tag/v6.9.7",
+  "windowsAsset": "GRAVITON-6.9.7-Windows.zip",
+  "androidAsset": "GRAVITON-6.9.7.apk",
+  "windowsSize": 121646126,
+  "androidSize": 123525765,
+  "windowsSha256": "55b715b0b50d1555fa175b7ab5975bdf83c12693fbad0afe478bd20692fdd9d0",
+  "androidSha256": "e0bc3f95ebdb6e575f95dd1cc56e136a4ef6fcae85384e4209ed09c6a6f561fb",
+  "signature": "kKIOAKbvEbwEJw3tIalc30OvYPNDCqfZWGrEirY7/oFwyUUv66C/Ld2Umz71FE/8osf65aQT0bOe+UReKFtZ4jfOY6E+Tk7jSCGfHM0xR57n6izdBWquk7vZ6G5VyVxAEkPWa+OEGEg7MwMX+Wkw41kHrE2naKkv+yReSnbrsDiIoPIT+y63/IzIchFIe8a+QMMQMeQr2tltB1aogIdBZzMZgbDcexAZOdkYMVb6fKH7pyXTy6Yr3PI/h+kqHj1NfMAhKfnOgvZ0H8QbtpFOjLFk3yOFZySe18u3tuMRdDaX6sHQDKcQD+Qyl4ruAEV23ZiF5WR8QjxWtuJCrkR4ETBZhbWRfvyeITmPtptq3VoHTHjUQNc7LBy0Z4FqlWNh56NY5VDZed7xz+iQuAfsqZxFPvMExIA477xC2G4GFG+OWujJ/mRAX2J2x3DS1g1v9C/ZUl6Q1uFiafm6eh/7ZGDz0O5SBi/LTEecCps07wvDMtCkaWSsW1S0INfxa6yh"
 }
